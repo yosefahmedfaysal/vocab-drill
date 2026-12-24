@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Vocab Drill",
+  "short_name": "Vocab Drill",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf9fd",
+  "theme_color": "#6557e8",
+  "description": "Vocabulary practice with spaced repetition and pronunciation checks.",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
