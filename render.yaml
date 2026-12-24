@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: vocab-drill
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-render.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /
+    envVars:
+      - key: VOCAB_DB
+        value: /tmp/vocab_drill.db
+      - key: OPENAI_MODEL
+        value: gpt-4.1-mini
