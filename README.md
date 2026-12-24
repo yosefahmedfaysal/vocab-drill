@@ -6,7 +6,7 @@ Vocab Drill is a responsive vocabulary practice web app for language learners. I
 
 - Add, search, practise, and delete vocabulary words.
 - Review words with a spaced-repetition schedule based on a 0–5 recall rating.
-- Hear a browser text-to-speech pronunciation model and, where supported, check pronunciation with speech recognition.
+- Hear each word through the browser text-to-speech pronunciation model.
 - Track the number of words in the library, due reviews, and mastered words.
 - Optionally generate an eight-word vocabulary set with the OpenAI API.
 - Save vocabulary and review schedules in a local SQLite database.
@@ -16,7 +16,7 @@ Vocab Drill is a responsive vocabulary practice web app for language learners. I
 ## Requirements
 
 - Python 3.10 or newer.
-- A current browser. Chrome or Edge provide the broadest support for speech recognition.
+- A current browser with text-to-speech support for pronunciation playback.
 - An OpenAI API key only if you want to use AI vocabulary generation.
 
 ## Install and run on Windows
@@ -47,13 +47,13 @@ This demo has no accounts, so anyone with the public address can see and change 
 
 - The SQLite database is created as `vocab_drill.db` in the folder where the app is run. Each installation stores its own local practice data.
 - Five starter words are added once to a new empty database. Deleting them does not add them again.
-- The service worker caches the app shell; browser speech recognition still depends on browser support and microphone permission.
+- The service worker caches the app shell; pronunciation playback uses the browser speech synthesis feature.
 - SQLite is used so the project runs without cloud accounts. This version has no user accounts or multi-device sync and is intended for local demonstration, not collecting personal data.
 
 ## Submission checklist
 
 - Demonstrate adding a word, searching the library, completing a review, and checking the dashboard counts.
-- Test text-to-speech and speech recognition on the browser and device used for the demonstration; support and recognition accuracy vary.
+- Test text-to-speech pronunciation playback on the browser and device used for the demonstration.
 - If AI generation is enabled, review generated vocabulary for accuracy, level, translation, and example quality.
 - Include any user research findings required by the course. The starter project does not contain real student feedback.
 - Describe the local-only data model and the lack of authentication when presenting the project’s scope.
